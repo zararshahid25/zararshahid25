@@ -47,11 +47,6 @@ K-Means customer segmentation · Elbow method · Interactive Streamlit app
 
 ---
 
-### GitHub Stats
-
-![Zarar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=zararshahid25&show_icons=true&theme=dark&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zararshahid25&layout=compact&theme=dark&hide_border=true)
-
 ---
 
 ### Connect
